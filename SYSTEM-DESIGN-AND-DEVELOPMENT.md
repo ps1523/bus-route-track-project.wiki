@@ -69,10 +69,13 @@ and password, with an option to remember the user for future visits.
 selecting stops from a dropdown menu populated dynamically based on the database. This
 approach reduces errors by limiting choices to valid entries. Auto-complete features further
 enhance the user experience by suggesting possible entries as the user types.
+
+
 • QR Code Generation and Scan: Administrators can generate QR codes for bus routes
 through a simple interface where they select a bus number and click a button to create the
 QR code. Users scan QR codes using their mobile devices, which are then processed by the
 system to display relevant route information without requiring manual input.
+
 • Feedback and Queries: A dedicated form allows users to submit feedback or queries,
 categorizing their submission for efficient processing. This form includes text areas for
 detailed descriptions and options to upload relevant attachments for clarity
@@ -84,20 +87,30 @@ accessible, and actionable manner. This phase is crucial for ensuring that users
 understand and act upon the information provided by the system. The output design strategy
 encompasses various display formats, information architecture, and interaction design
 principles to enhance user engagement and satisfaction.
+
+
 3.3.1 Information Display and Visualization
 The system employs a variety of methods to display information effectively to users and
 administrators, including tables, lists, interactive maps, and QR codes. Each method is chosen
 based on the type of information being presented and the user's context.
+
+
 • Bus Route and Stop Details: Information about bus routes, including stop names, arrival
 times, and charges, is presented in tabular format for easy comparison and understanding.
 The tables are sortable and filterable to allow users to customize the view according to their
 preferences.
+
+
 • QR Code Display: QR codes generated for each bus route are displayed prominently for
 easy scanning. Additional details about the route are provided adjacent to the QR code to
 give users context before scanning.
+
+
 Interactive Maps: For users seeking bus route information, interactive maps display the
 route with markers for each stop. Users can click on markers to see detailed stop
 information, enhancing their planning process with a visual representation of the route.
+
+
 • Feedback and Query Responses: Responses to user queries and feedback are formatted as
 personalized messages, ensuring clarity and demonstrating the system's attentiveness to
 user inputs. Administrators receive notifications and summaries of user interactions in
@@ -108,14 +121,20 @@ Consistent with the input design, the output design adheres to accessibility sta
 that all users, including those with disabilities, can access and understand the system's outputs.
 This includes the use of alt text for images, accessible tables, and compliance with color
 contrast ratios for users with visual impairments.
+
+
 1. Responsive Design: The system's output design is responsive, ensuring that information is
 presented effectively across devices of varying screen sizes, from desktops to mobile
 phones. This responsiveness enhances the usability of the system, particularly for users
 accessing QR codes and route information on the go.
+
+
 2. Real-time Updates: For dynamic information such as bus arrival times, the system provides
 real-time updates. This ensures that users have access to the most current information,
 critical for planning their travel. Real-time data are presented in a way that highlights
 updates, such as flashing indicators or automated refreshes, to draw user attention.
+
+
 3. Customization and Personalization: Where possible, the system offers users the ability to
 customize the output presentation, such as choosing which columns to display in tables or
 setting preferences for notification types. This personalization enhances user engagement
@@ -126,10 +145,14 @@ The system's output design incorporates principles of interaction design to faci
 engagement with the information presented. This includes clear call-to-action buttons, 
 interactive elements that provide additional details on hover or click, and intuitive
 navigation pathways that guide users through the information hierarchy.
+
+
 • Feedback Loops: The design includes feedback loops, such as confirmation messages after
 successful actions (e.g., QR code scans, feedback submission) and error messages that are
 informative and suggest corrective actions. These feedback mechanisms ensure users are
 aware of the system state and can navigate the interface with confidence.
+
+
 • Guided Actions: For complex outputs, such as route planning results, the system offers
 guided actions, suggesting the next steps users can take. For example, after scanning a QR
 code to view a bus route, users may be prompted to bookmark the route for future reference
@@ -173,6 +196,8 @@ stores personal information such as name_user, gender, email_id, and mobile_numb
 alongside credentials used for system access (username and password). This table is pivotal for
 implementing authentication mechanisms and personalizing user experiences based on the
 stored demographic information.
+
+
 Database Relationships
 The relational structure between these tables is meticulously designed to ensure data
 integrity and facilitate efficient data retrieval. For instance, the foreign key User_id in the
@@ -180,6 +205,8 @@ QueryTab table and BusNumber in the StopMaster table create explicit connections
 user queries, bus details, and bus stops. These relationships enable complex queries across the
 database, such as retrieving all queries made by a specific user or listing all stops for a particular
 bus route.
+
+
 Normalization and Data Integrity
 The database design adheres to normalization principles to eliminate redundancy,
 ensure data integrity, and optimize storage. By segregating information into dedicated tables
@@ -200,14 +227,21 @@ programs, or expanded user profiles.
 Designed exclusively for system administrators, this module offers secured access to the
 backend of the system. Administrators can manage bus routes, stop details, and user
 queries, ensuring that the system remains up-to-date and functional.
+
+
+
 2. Bus Details
 Accessible to administrators, this module provides the capability to add, update, or remove
 bus routes and associated details. It serves as the central repository for all information
 related to bus services, ensuring that users have access to accurate and comprehensive data.
+
+
 3. Stop Details
 Similar to the Bus Details module but focused on bus stops, this feature allows
 administrators to manage stop-specific information such as location, scheduled arrival
 times, and any special notes or alerts relevant to passengers.
+
+
 4. User Registration and Login
 This module provides the initial interface for new users to register within the system. It
 captures essential user information such as name, email, and contact details, and facilitates
@@ -222,17 +256,23 @@ on their starting point and destination. It provides comprehensive details, incl
 along the route, the fare for the journey, and estimated travel times. This module helps users
 plan their travel efficiently, offering real-time data to make informed decisions about their
 transit options.
+
+
 6. Stop Details
 Focused on providing timely information, this module lists the arrival times of buses at
 specific stops. Users can select a stop and view the schedule of all buses arriving at that
 location, helping them to better coordinate their travel plans. This module is integral to
 improving the predictability and reliability of bus services for passengers.
+
+
 7. QR Scan
 Leveraging the QRCoder.dll, this innovative module allows users to generate and scan QR
 codes associated with specific bus routes. Each QR code contains detailed information
 about the route, stops, and fare, accessible with a simple scan. This feature simplifies the
 access to route details, making it a convenient option for users on the go and enhances the
 digital interaction with the transit system.
+
+
 8. Query
 A platform for user feedback and engagement, this module enables users to post queries or
 complaints regarding bus services. It serves as a direct communication channel between
@@ -240,11 +280,16 @@ passengers and transit authorities, facilitating timely responses and resolution
 encountered. This module is key to maintaining high service standards and ensuring user
 satisfaction
 
+
+
 9. View Queries
 This administrative module offers a consolidated view of all queries and complaints
 submitted by users. It enables administrators to respond to feedback, address concerns, and
 implement necessary changes or improvements based on user input.
+
+
 10. View Registered Users
 Providing insight into the user base, this module allows administrators to view the list of
 registered users, their profiles, and activity within the system. It is essential for managing
 user accounts and understanding user demographics for targeted service improvements.
+
